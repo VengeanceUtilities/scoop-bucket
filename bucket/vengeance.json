@@ -1,12 +1,12 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Hybrid music player for Windows with YouTube Music, SoundCloud, Spotify playlists and local files, a real-time DSP chain and a click-through gaming HUD.",
   "homepage": "https://vengeanceutilities.de",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/VengeanceUtilities/VengeanceDesktop/releases/download/v1.1.1/vengeance-1.1.1-win-x64.zip",
-      "hash": "CDD56C98A171DE0D3DA131E9FC693DB6A0A9436BF69B989F003ABF22FBB6DA3F"
+      "url": "https://github.com/VengeanceUtilities/VengeanceDesktop/releases/download/v1.1.2/vengeance-1.1.2-win-x64.zip",
+      "hash": "5E996A01BBD16ADEFF59A47F56D6DA81742B89A1AA0B932ADF2B78899698BADF"
     }
   },
   "bin": "Vengeance.exe",
